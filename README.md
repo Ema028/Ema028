@@ -1,16 +1,39 @@
-## Hi there 👋
+# Emanuelle Natal
 
-<!--
-**Ema028/Ema028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at UERJ focused on:
+- Robotics
+- Intelligent Systems
+- Backend Development
+- Applied Machine Learning
 
-Here are some ideas to get you started:
+Member of UERJBotz robotics team and project leader for competitive robotics systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring reinforcement learning, embedded AI, autonomous systems, and optimization.
+
+Some highlighted projects include graph search systems, IoT optimization APIs, robotics software, and applied ML pipelines.
+
+---
+
+## Featured Technologies
+
+`Python` `C` `SQL`
+`FastAPI` `Streamlit`
+`Scikit-learn` `XGBoost`
+`Power BI` `Looker Studio`
+`Git` `ESP32`
+
+---
+
+## Awards
+
+- Silver Medal — Brazilian Astronomy Olympiad (OBA)
+- National Bronze Medal — Kangaroo Mathematics Competition
+- State Gold + National Silver — Mathématiques Sans Frontières
+- Honorable Mention — ONC Physics Olympiad
+
+---
+
+## Links
+
+💼 [LinkedIn](https://www.linkedin.com/in/emanuelle-natal-7595862b3/)
+📫 emanuellenmoura@gmail.com
